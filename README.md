@@ -849,4 +849,4 @@ If this project feels useful, thoughtful, or inspiring, consider giving the repo
   <strong>ProofTrail</strong><br />
   Evidence · Context · Controlled Proof
 </p>
-```
+
